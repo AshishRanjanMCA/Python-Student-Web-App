@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Students List</title>
+</head>
+<body>
+    <h1>Students List</h1>
+
+    {% if students %}
+        <ul>
+            {% for student in students %}
+                <li>{{ student.name }} - {{ student.course }}</li>
+            {% endfor %}
+        </ul>
+    {% else %}
+        <p>No students added yet.</p>
+    {% endif %}
+
+    <br>
+    <a href="/">Go Back</a>
+</body>
+</html>
